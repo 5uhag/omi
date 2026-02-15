@@ -1,0 +1,113 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: #ff4d4d;
+}
+
+.input-group {
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+input {
+    padding: 0.8rem;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    border: 1px solid #555;
+    background: #333;
+    color: white;
+    width: 100%;
+    max-width: 300px;
+}
+
+.monitor-btn {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px rgba(76, 175, 80, 0.4);
+    text-transform: uppercase;
+}
+
+.monitor-btn.active {
+    background-color: #ff4d4d;
+    box-shadow: 0 0 30px rgba(255, 77, 77, 0.6);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.status-box {
+    margin: 1.5rem 0;
+    font-size: 1.2rem;
+    min-height: 3rem;
+}
+
+.alert-success {
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.transcript-box {
+    margin-top: 2rem;
+    padding: 1rem;
+    background: #333;
+    border-radius: 8px;
+    min-height: 60px;
+    font-family: monospace;
+    opacity: 0.7;
+}
+
+.instructions {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #888;
+}
